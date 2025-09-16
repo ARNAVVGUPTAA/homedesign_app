@@ -1,0 +1,4 @@
+# Placeholder for house.glb or house.fbx model
+# Replace this file with your actual 3D house model
+# Supported formats: .glb, .fbx
+# Recommended size: Small scale (0.1-0.5 units)
